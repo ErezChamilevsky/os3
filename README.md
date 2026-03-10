@@ -15,7 +15,7 @@ The goal of the project is to demonstrate practical experience with:
 ---
 
 ## System Architecture
-<img width="600" height="405" alt="system_architecture" src="https://github.com/user-attachments/assets/0cdb72db-06fb-466c-84eb-ee753738caab" />
+<img width="600" height="400" alt="system_architecture" src="https://github.com/user-attachments/assets/2bfd224f-9d25-44ac-94cf-da3380f57378" />
 
 <!-- Replace diagram.png with your diagram file -->
 <p align="center">
